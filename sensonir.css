@@ -1,0 +1,163 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   Sensonir – עיצוב דף התוכנה, בשפה של התוכנה עצמה (ולא של אתר Fabnir):
+   גרפיט ניטרלי + דגש אינדיגו, כותרות סקשן בתוך פס, מסגרות "זכוכית" שהאפקט שלהן
+   מופיע רק בריחוף, סמלים בגוון משלהם, ואיור של חלון התוכנה במקום רקע הנקודות.
+   הצבעים זהים לערכות "אפור פרמיום" / "לבן פרמיום" של התוכנה (camguard/style.py).
+   ───────────────────────────────────────────────────────────────────────────── */
+:root{
+  --g-bg:#0f0f11; --g-pop:#1b1b1e; --g-text:#ededf0; --g-soft:#b3b3bb; --g-muted:#85858e;
+  --g-accent:#22d9f7; --g-accent-hover:#74e9ff; --g-on-accent:#031820;
+  --g-line:rgba(255,255,255,.07); --g-line-strong:rgba(255,255,255,.13); --g-line-hover:rgba(255,255,255,.30);
+  --g-glass:rgba(255,255,255,.030); --g-glass-hover:rgba(255,255,255,.070);
+  --g-band0:rgba(255,255,255,.025); --g-band1:rgba(255,255,255,.085);
+  --g-sel:rgba(34,217,247,.16); --g-sel-line:rgba(34,217,247,.55);
+  --t-indigo:#22d9f7; --t-rose:#ff7a90; --t-violet:#b08cff; --t-amber:#f5b455; --t-green:#3ddc97; --t-sky:#5cc8f2;
+  --g-shadow:0 30px 80px -30px rgba(0,0,0,.85);
+}
+html[data-theme="light"]{
+  --g-bg:#f3f3f5; --g-pop:#ffffff; --g-text:#17171a; --g-soft:#45454c; --g-muted:#70707a;
+  --g-accent:#0789ad; --g-accent-hover:#066e8c; --g-on-accent:#ffffff;
+  --g-line:rgba(0,0,0,.075); --g-line-strong:rgba(0,0,0,.14); --g-line-hover:rgba(0,0,0,.30);
+  --g-glass:rgba(255,255,255,.62); --g-glass-hover:#ffffff;
+  --g-band0:#ffffff; --g-band1:rgba(0,0,0,.045);
+  --g-sel:rgba(7,137,173,.10); --g-sel-line:rgba(7,137,173,.50);
+  --t-indigo:#0789ad; --t-rose:#d5354a; --t-violet:#7c4ddb; --t-amber:#b96a00; --t-green:#0f9d58; --t-sky:#0d86b8;
+  --g-shadow:0 30px 70px -34px rgba(20,20,40,.45);
+}
+
+/* ── בסיס ── */
+html,html[data-theme="light"]{background:var(--g-bg)}
+body{font-family:'Heebo','Segoe UI',sans-serif;color:var(--g-soft);line-height:1.7}
+html[data-theme="light"] body{color:var(--g-soft)}
+main{position:relative;z-index:1}
+.g-bg{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 78% -8%,rgba(34,217,247,.16),transparent 62%),
+    radial-gradient(700px 480px at 6% 18%,rgba(34,217,247,.07),transparent 60%);}
+.g-bg::after{content:"";position:absolute;inset:0;opacity:.55;
+  background-image:linear-gradient(var(--g-line) 1px,transparent 1px),linear-gradient(90deg,var(--g-line) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(ellipse 75% 60% at 50% 0%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(ellipse 75% 60% at 50% 0%,#000 30%,transparent 78%);}
+html[data-theme="light"] .g-bg{background:
+    radial-gradient(900px 520px at 78% -8%,rgba(7,137,173,.10),transparent 62%),
+    radial-gradient(700px 480px at 6% 18%,rgba(7,137,173,.05),transparent 60%);}
+[id]{scroll-margin-top:118px}
+
+/* ── סמל בגוון משלו ── */
+.g-ic{--t:var(--t-indigo);flex:0 0 auto;width:38px;height:38px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;
+  color:var(--t);background:color-mix(in srgb,var(--t) 13%,transparent);border:1px solid color-mix(in srgb,var(--t) 30%,transparent)}
+.g-indigo{--t:var(--t-indigo)}.g-rose{--t:var(--t-rose)}.g-violet{--t:var(--t-violet)}
+.g-amber{--t:var(--t-amber)}.g-green{--t:var(--t-green)}.g-sky{--t:var(--t-sky)}
+
+/* ── פתיח: טקסט מצד אחד, חלון התוכנה מהצד השני ── */
+.g-hero{max-width:1160px;margin:0 auto;padding:158px 24px 34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:52px;align-items:center;background:transparent}
+.g-chip{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.2px;color:var(--g-accent);background:var(--g-sel);border:1px solid var(--g-sel-line);border-radius:999px;padding:4px 13px}
+.g-hero h1{font-family:'Heebo','Segoe UI',sans-serif;font-weight:800;font-size:clamp(2rem,4.1vw,3.05rem);line-height:1.16;letter-spacing:-.03em;color:var(--g-text);margin:18px 0 14px;text-shadow:none}
+.g-sub{font-size:1.06rem;color:var(--g-soft);max-width:520px;line-height:1.75}
+.g-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.g-meta{margin-top:16px;font-size:13px;color:var(--g-muted)}
+.g-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;
+  color:var(--g-text);background:var(--g-glass);border:1px solid var(--g-line-strong);transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.g-btn:hover{background:var(--g-glass-hover);border-color:var(--g-line-hover)}
+.g-btn-main{color:var(--g-on-accent);background:var(--g-accent);border-color:transparent;font-weight:700;box-shadow:0 10px 30px -12px var(--g-accent)}
+.g-btn-main:hover{background:var(--g-accent-hover);border-color:transparent;transform:translateY(-1px)}
+.g-btn:focus-visible{outline:2px solid var(--g-accent);outline-offset:3px}
+
+/* ── איור של חלון התוכנה (CSS בלבד, בלי תמונות אמיתיות ממצלמה) ── */
+.g-app{display:flex;aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:#141416;border:1px solid rgba(255,255,255,.13);
+  box-shadow:var(--g-shadow),0 0 0 1px rgba(0,0,0,.4),0 0 90px -30px rgba(34,217,247,.55)}
+.g-app-side{flex:0 0 9.5%;min-width:44px;background:#141416;border-inline-end:1px solid rgba(255,255,255,.07);display:flex;flex-direction:column;align-items:center;gap:9%;padding:7% 0}
+.g-app-logo{width:56%;aspect-ratio:1;border-radius:28%;background:linear-gradient(135deg,#3a3a40,#111113);border:1px solid rgba(255,255,255,.25);position:relative;margin-bottom:6%}
+.g-app-logo::after{content:"";position:absolute;inset:24%;border-radius:50%;border:2.5px solid #f2f2f4}
+.g-app-side i{width:56%;aspect-ratio:1;border-radius:26%;background:rgba(255,255,255,.06);border:1px solid transparent}
+.g-app-side i.on{background:rgba(34,217,247,.16);border-color:rgba(34,217,247,.55)}
+.g-app-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:9px;padding:11px;background:#0f0f11}
+.g-app-head{flex:0 0 13%;border-radius:10px;border:1px solid rgba(255,255,255,.07);background:linear-gradient(90deg,rgba(255,255,255,.085),rgba(255,255,255,.025));display:flex;align-items:center;justify-content:space-between;padding:0 3.2%}
+.g-app-head span{width:26%;height:26%;border-radius:99px;background:rgba(255,255,255,.34)}
+.g-app-head em{width:13%;height:44%;border-radius:99px;background:rgba(61,220,151,.16);border:1px solid rgba(61,220,151,.45);position:relative}
+.g-app-head em::after{content:"";position:absolute;top:18%;bottom:18%;inset-inline-end:8%;aspect-ratio:1;border-radius:50%;background:#3ddc97}
+.g-app-wall{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2px;border-radius:9px;overflow:hidden;background:#050506}
+.g-tile{position:relative;display:block;overflow:hidden}
+.g-tile::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px)}
+.g-tile b{position:absolute;top:8%;inset-inline-start:5%;width:7px;height:7px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.22)}
+.g-tile u{position:absolute;top:8%;inset-inline-end:5%;width:7px;height:7px;border-radius:50%;background:#ff6676;box-shadow:0 0 0 3px rgba(255,102,118,.24)}
+.g-t1{background:radial-gradient(60% 70% at 72% 26%,rgba(255,206,140,.42),transparent 62%),linear-gradient(180deg,#2b2f38 0%,#14161b 62%,#0c0d10 100%)}
+.g-t2{background:radial-gradient(70% 60% at 24% 78%,rgba(120,168,255,.26),transparent 64%),linear-gradient(200deg,#252a36 0%,#151820 55%,#0b0c10 100%)}
+.g-t3{background:radial-gradient(64% 58% at 58% 70%,rgba(96,190,140,.24),transparent 66%),linear-gradient(170deg,#20282a 0%,#131819 58%,#0a0c0c 100%)}
+.g-t4{background:radial-gradient(58% 66% at 34% 30%,rgba(196,172,255,.24),transparent 62%),linear-gradient(190deg,#2a2832 0%,#17161c 56%,#0c0c10 100%)}
+
+/* ── סקשנים: כותרת בתוך פס, ומתחתיה כרטיסי זכוכית ── */
+.g-wrap{max-width:1160px;margin:0 auto;padding:6px 24px 84px;background:transparent}
+.g-band{display:flex;align-items:center;gap:13px;margin:58px 0 16px;padding:12px 16px;border-radius:14px;border:1px solid var(--g-line);
+  background:linear-gradient(to left,var(--g-band0),var(--g-band1))}
+html[dir="ltr"] .g-band{background:linear-gradient(to right,var(--g-band0),var(--g-band1))}
+.g-band h2{font-family:'Heebo','Segoe UI',sans-serif;font-size:17.5px;font-weight:700;letter-spacing:-.01em;color:var(--g-text);line-height:1.3}
+.g-band p{font-size:13px;color:var(--g-muted);line-height:1.5;margin-top:1px}
+.g-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.g-cards.g-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g-card{padding:19px 19px 20px;border-radius:14px;border:1px solid var(--g-line);background:var(--g-glass);
+  transition:background .2s ease,border-color .2s ease,box-shadow .2s ease}
+.g-card:hover{background:var(--g-glass-hover);border-color:var(--g-line-strong);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 18px 40px -26px rgba(0,0,0,.7)}
+html[data-theme="light"] .g-card:hover{box-shadow:0 16px 36px -24px rgba(20,20,40,.30)}
+.g-card h3{font-family:'Heebo','Segoe UI',sans-serif;font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--g-text);margin:13px 0 5px;line-height:1.35}
+.g-card p{font-size:14.2px;color:var(--g-soft);line-height:1.75}
+.g-num{width:38px;height:38px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;
+  color:var(--g-accent);background:var(--g-sel);border:1px solid var(--g-sel-line)}
+
+/* ── טוב לדעת ── */
+.g-note{display:flex;gap:16px;align-items:flex-start;margin-top:58px;padding:20px;border-radius:14px;border:1px solid var(--g-line);background:var(--g-glass);
+  transition:background .2s ease,border-color .2s ease}
+.g-note:hover{background:var(--g-glass-hover);border-color:var(--g-line-strong)}
+.g-note h2{font-family:'Heebo','Segoe UI',sans-serif;font-size:17px;font-weight:700;color:var(--g-text);letter-spacing:-.01em;line-height:1.35}
+.g-note p{font-size:14.2px;color:var(--g-soft);line-height:1.8;margin-top:6px;max-width:760px}
+.g-note .g-actions{margin-top:18px}
+
+/* ── מסכים צרים ── */
+@media (max-width:980px){
+  .g-hero{grid-template-columns:1fr;gap:34px;padding-top:128px}
+  .g-hero-art{max-width:640px;width:100%;margin:0 auto}
+  .g-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .g-hero{padding:112px 18px 24px}
+  .g-wrap{padding:0 18px 64px}
+  .g-cards,.g-cards.g-two{grid-template-columns:1fr}
+  .g-band{margin-top:44px}
+  .g-note{flex-direction:column;margin-top:44px}
+  .g-actions .g-btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){ .g-btn,.g-card,.g-note{transition:none} .g-btn-main:hover{transform:none} }
+
+/* ── התפריט העליון והפוטר (המנגנון מ-site.css) בצבע הדגש של Sensonir ── */
+.navbar-cta{background:var(--g-accent)!important;color:var(--g-on-accent)!important;border-color:transparent!important;box-shadow:0 10px 30px -12px var(--g-accent)!important;text-shadow:none!important}
+.navbar-cta:hover{background:var(--g-accent-hover)!important;transform:translateY(-1px)!important}
+.navbar-cta::after{display:none!important}
+.ctl-group button.on{background:var(--g-accent)!important;color:var(--g-on-accent)!important;box-shadow:none!important}
+.navbar-logo img{filter:none!important}
+.navbar-links a:not(.navbar-cta):hover{color:var(--g-text)!important}
+footer{background:transparent;border-top:1px solid var(--g-line);color:var(--g-muted);position:relative;z-index:1}
+footer a{color:var(--g-accent)}
+html[data-theme="light"] footer{background:transparent;color:var(--g-muted)}
+
+/* ── דף "ההורדה מתחילה" ── */
+.g-dl{max-width:720px;margin:0 auto;padding:168px 24px 10px;text-align:center;background:transparent}
+.g-dl-ic{width:76px;height:76px;border-radius:22px;box-shadow:0 18px 50px -18px var(--g-accent)}
+.g-dl h1{font-family:'Heebo','Segoe UI',sans-serif;font-weight:800;font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.03em;line-height:1.2;color:var(--g-text);margin:22px 0 10px;text-shadow:none}
+.g-dl .g-sub{margin:0 auto}
+.g-dl-retry{margin-top:20px;font-size:14.5px;color:var(--g-soft)}
+.g-dl-retry a{color:var(--g-accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.g-dl-actions{justify-content:center;margin-top:30px}
+@media (max-width:640px){ .g-dl{padding-top:118px} }
+
+/* ---------- Sensonir: the hero picture is the Dashboard (four live cards) ---------- */
+.s-wall{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:7px}
+.s-card{position:relative;border-radius:9px;border:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.035);overflow:hidden;padding:8% 7% 0}
+.s-card b{display:block;width:38%;height:7%;min-height:5px;border-radius:99px;background:rgba(255,255,255,.30)}
+.s-card strong{display:block;margin-top:7%;width:30%;height:16%;min-height:10px;border-radius:5px;background:rgba(255,255,255,.80)}
+.s-card svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:52%}
+.s-card .s-bars{position:absolute;left:7%;right:7%;bottom:12%;display:flex;flex-direction:column;gap:9%}
+.s-card .s-bars i{display:block;height:6px;border-radius:99px;background:rgba(255,255,255,.10);position:relative;overflow:hidden}
+.s-card .s-bars i::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:99px;background:var(--c)}
