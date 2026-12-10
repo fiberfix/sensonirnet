@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.1.0/SensonirNET-Setup-0.1.0.exe",
+  "sha256": "6e95becc2e4f18c7eb8ef4c861defb53d6580cc0a0462a93be6c1804b49ea995",
+  "size": 29450594,
+  "notes": [
+    "First version of SensonirNET - the network toolkit, sister app of Sensonir",
+    "Network overview: every detail of the chosen network on one screen, with live traffic and quick tests",
+    "Adapters: link speed, duplex, CRC errors, driver age, power saving and every driver setting with advice",
+    "IP scanner: every address in order with name, MAC, maker, device type, ping and open services",
+    "Wi-Fi analyzer: channel graph with real widths, busy / free channels and the recommended channel",
+    "Slowness check, toolbox, one-click repairs with backup, monitoring and alerts, app usage, saved Wi-Fi and PDF reports"
+  ],
+  "published": "2026-12-10"
+}
