@@ -35,6 +35,7 @@
 </script>
 <link rel="stylesheet" href="site.css?v=2">
 <link rel="stylesheet" href="sensonir.css?v=1">
+<link rel="stylesheet" href="snet.css?v=1">
 </head>
 <body>
 <a href="#main-content" class="skip-link" data-i18n="skip">דלג לתוכן הראשי</a>
@@ -60,8 +61,9 @@
     <button class="hamburger" id="hamburger" aria-label="תפריט" aria-expanded="false" aria-controls="navLinks">☰</button>
   </div>
   <div class="navbar-links" id="navLinks">
-    <a href="#features" data-i18n="nav_features">מה בתוכנה</a>
-    <a href="#install" data-i18n="nav_install">התקנה</a>
+    <a href="#tools" data-i18n="nav_features">מה בתוכנה</a>
+    <a href="#diagnose" data-i18n="nav_diag">בדיקת איטיות</a>
+    <a href="#report" data-i18n="nav_report">דוח ללקוח</a>
     <a href="#help" data-i18n="nav_help">עזרה</a>
     <a href="https://www.fiberfix.co.il/" data-i18n="nav_home">FiberFix</a>
     <a href="https://www.fiberfix.co.il/contact.html" data-i18n="nav_contact">צור קשר</a>
@@ -70,139 +72,256 @@
 </nav>
 </header>
 <main id="main-content">
-<section class="g-hero">
-  <div class="g-hero-text">
-    <span class="g-chip" data-i18n="g_label">תוכנות מבית FiberFix</span>
-    <h1 data-i18n="g_h1">SensonirNET – כל מה שטכנאי רשתות צריך</h1>
-    <p class="g-sub" data-i18n="g_sub">אבחון רשת קווית ואלחוטית, סורק IP, מנתח ערוצי Wi-Fi, בדיקת איטיות, תיקון רשת ודוח PDF ללקוח. חינם, בלי פרסומות ובלי חשבון</p>
+<section class="n-hero">
+  <div>
+    <span class="g-chip" data-i18n="n_chip">תוכנות מבית FiberFix · האחות של Sensonir</span>
+    <h1><span data-i18n="n_h1a">כל הרשת.</span> <span class="n-grad"><span data-i18n="n_h1b">תוכנה אחת.</span></span></h1>
+    <p class="g-sub" data-i18n="n_sub">SensonirNET היא ארגז הכלים של טכנאי הרשתות: מאבחנת רשת קווית ואלחוטית, סורקת כל מכשיר, מנתחת ערוצי Wi-Fi, מוצאת למה האינטרנט איטי ומפיקה דוח PDF ללקוח. חינם, בלי פרסומות ובלי חשבון.</p>
     <div class="g-actions">
       <a class="g-btn g-btn-main" href="download/" data-dl><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 20h16"/></svg><span data-i18n="g_dl_cta">הורדת SensonirNET</span></a>
-      <a class="g-btn" href="#features"><span data-i18n="g_more">מה בתוכנה</span></a>
+      <a class="g-btn" href="#tools"><span data-i18n="n_more">מה יש בפנים</span></a>
     </div>
-    <p class="g-meta"><span id="rowVer" hidden><span data-i18n="g_meta">גרסה</span> <bdi id="gVer" dir="ltr"></bdi> &nbsp;·&nbsp; </span><span id="rowSize" hidden><bdi id="gSize" dir="ltr"></bdi> &nbsp;·&nbsp; </span><span data-i18n="g_r3v">Windows 10 / 11 (64 ביט)</span></p>
+    <div class="n-facts">
+      <span class="n-fact"><i></i><span data-i18n="n_fa">12 כלים במקום אחד</span></span>
+      <span class="n-fact"><i></i><span data-i18n="n_fb">Wi-Fi 4 עד Wi-Fi 7 כולל 6GHz</span></span>
+      <span class="n-fact"><i></i><span data-i18n="n_fc">Windows 10 / 11</span></span>
+    </div>
+    <p class="g-meta"><span id="rowVer" hidden><span data-i18n="g_meta">גרסה</span> <bdi id="gVer" dir="ltr"></bdi> &nbsp;·&nbsp; </span><span id="rowSize" hidden><bdi id="gSize" dir="ltr"></bdi></span></p>
   </div>
-  <div class="g-hero-art">
-      <div class="g-app" dir="ltr" aria-hidden="true">
-        <div class="g-app-side"><span class="g-app-logo"></span><i class="on"></i><i></i><i></i><i></i><i></i></div>
-        <div class="g-app-main">
-          <div class="g-app-head"><span></span><em></em></div>
-          <div class="s-wall">
-            <i class="s-card" style="grid-column:1 / span 2"><b></b><svg viewBox="0 0 200 60" preserveAspectRatio="none" style="height:74%"><path d="M8,60 C10,60 10,14 16,14 L52,14 C58,14 58,60 60,60 Z" fill="#22d9f7" fill-opacity=".22" stroke="#22d9f7" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M40,60 C42,60 42,34 47,34 L78,34 C83,34 83,60 85,60 Z" fill="#b08cff" fill-opacity=".16" stroke="#b08cff" stroke-width="1.6" vector-effect="non-scaling-stroke"/><path d="M104,60 C106,60 106,26 111,26 L140,26 C145,26 145,60 147,60 Z" fill="#f5b455" fill-opacity=".16" stroke="#f5b455" stroke-width="1.6" vector-effect="non-scaling-stroke"/><path d="M150,60 C152,60 152,40 157,40 L186,40 C191,40 191,60 193,60 Z" fill="#3ddc97" fill-opacity=".16" stroke="#3ddc97" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></i>
-            <i class="s-card"><b></b><strong></strong><span class="s-bars"><i style="--w:82%;--c:#3ddc97"></i><i style="--w:64%;--c:#3ddc97"></i><i style="--w:31%;--c:#f5b455"></i></span></i>
-            <i class="s-card"><b></b><strong></strong><svg viewBox="0 0 100 40" preserveAspectRatio="none"><polyline points="0,30 12,28 24,31 36,26 48,29 60,24 72,27 84,22 100,25" fill="none" stroke="#22d9f7" stroke-width="2.2" vector-effect="non-scaling-stroke"/><polygon points="0,40 0,30 12,28 24,31 36,26 48,29 60,24 72,27 84,22 100,25 100,40" fill="#22d9f7" opacity=".13"/></svg></i>
-          </div>
-        </div>
-      </div>
+  <div class="n-stage">
+    <div class="n-frame"><img class="shot-dark" src="assets/shots/wifi_dark.webp" alt="מנתח ערוצי ה-Wi-Fi של SensonirNET" loading="lazy" width="1440" height="900"><img class="shot-light" src="assets/shots/wifi_light.webp" alt="מנתח ערוצי ה-Wi-Fi של SensonirNET" loading="lazy" width="1440" height="900"></div>
+    <div class="n-float n-f1"><span class="g-ic g-indigo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10.5 10.5 0 0 1 14 0"/><path d="M8.5 15.5a5.5 5.5 0 0 1 7 0"/><path d="M12 19h.01"/></svg></span><div><b dir="ltr">-48 dBm</b><small data-i18n="n_fl1">אות חזק · ערוץ 36</small></div></div>
+    <div class="n-float n-f2"><span class="g-ic g-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><div><b dir="ltr">17</b><small data-i18n="n_fl2">מכשירים ברשת</small></div></div>
+    <div class="n-float n-f3"><span class="g-ic g-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4"/><path d="M3.3 17a9 9 0 1 1 17.4 0"/></svg></span><div><b dir="ltr">7.8 ms</b><small data-i18n="n_fl3">פינג לאינטרנט</small></div></div>
   </div>
 </section>
 
-<section class="g-wrap">
-    <div class="g-band" id="features">
-      <span class="g-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
-      <div><h2 data-i18n="g_feat_t">מה בתוכנה</h2><p data-i18n="g_feat_s">כל מה שטכנאי רשתות צריך – בתוכנה אחת</p></div>
-    </div>
-    <div class="g-cards">
-      <article class="g-card"><span class="g-ic g-indigo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><h3 data-i18n="g_f1_t">כל פרטי הרשת במסך אחד</h3><p data-i18n="g_f1_p">בוחרים רשת ורואים הכול: כתובות, Gateway, DNS, DHCP וחכירה, IP ציבורי וספק, קישור, ופרטי Wi-Fi מלאים.</p></article>
-      <article class="g-card"><span class="g-ic g-sky"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><h3 data-i18n="g_f2_t">אבחון כרטיסי רשת</h3><p data-i18n="g_f2_p">קישור 100Mb במקום גיגה, שגיאות CRC, Half duplex, דרייבר ישן, חיסכון בחשמל – וכל הגדרות הדרייבר עם המלצה.</p></article>
-      <article class="g-card"><span class="g-ic g-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><h3 data-i18n="g_f3_t">סורק IP</h3><p data-i18n="g_f3_p">כל הכתובות 1–254 לפי הסדר: שם, MAC, יצרן, סוג מכשיר, זמן תגובה ושירותים פתוחים – גם מכשירים שחוסמים Ping.</p></article>
-      <article class="g-card"><span class="g-ic g-sky"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10.5 10.5 0 0 1 14 0"/><path d="M8.5 15.5a5.5 5.5 0 0 1 7 0"/><path d="M12 19h.01"/></svg></span><h3 data-i18n="g_f4_t">מנתח ערוצי Wi-Fi</h3><p data-i18n="g_f4_p">גרף מעוצב של כל הרשתות ברוחב הערוץ האמיתי – רואים התנגשויות, ערוצים תפוסים ופנויים, והמלצה על הערוץ הטוב ביותר.</p></article>
-      <article class="g-card"><span class="g-ic g-amber"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14l4-4"/><path d="M3.3 17a9 9 0 1 1 17.4 0"/></svg></span><h3 data-i18n="g_f5_t">בדיקת איטיות</h3><p data-i18n="g_f5_p">מודדת כל חוליה – המחשב, ה-Wi-Fi או הכבל, הראוטר, DNS והספק – ואומרת במילים פשוטות איפה הבעיה ומה לעשות.</p></article>
-      <article class="g-card"><span class="g-ic g-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><h3 data-i18n="g_f6_t">ארגז כלים ותיקון רשת</h3><p data-i18n="g_f6_p">Ping, Traceroute, פורטים, DNS, Wake-on-LAN, מחשבון Subnet, בדיקות מהירות – ותיקונים בלחיצה, עם גיבוי לפני כל שינוי.</p></article>
-      <article class="g-card"><span class="g-ic g-rose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span><h3 data-i18n="g_f7_t">ניטור והתראות</h3><p data-i18n="g_f7_p">התראה כשמכשיר חדש מצטרף לרשת, כשמכשיר חשוב נופל או כשהאינטרנט נופל – ומי צורך את האינטרנט, לפי תוכנה.</p></article>
-      <article class="g-card"><span class="g-ic g-indigo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><h3 data-i18n="g_f8_t">דוח PDF ללקוח</h3><p data-i18n="g_f8_p">כל בדיקה נשמרת תחת שם הלקוח. בוחרים תוצאות ומפיקים דוח מקצועי עם הממצאים, הגרפים ופרטי הטכנאי.</p></article>
-      <article class="g-card"><span class="g-ic g-amber"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="3.5"/><path d="M10 13l9-9M16 7l3 3M14 9l2 2"/></svg></span><h3 data-i18n="g_f9_t">רשתות Wi-Fi שמורות</h3><p data-i18n="g_f9_p">כל הרשתות שהמחשב זוכר והסיסמאות שלהן – העתקה, ייצוא ושכחת רשת.</p></article>
-    </div>
+<div class="n-strip" aria-hidden="true"><div class="n-strip-in">
+  <span>Network overview</span><span>Adapter diagnosis</span><span>IP scanner</span><span>Wi-Fi channel analyzer</span><span>Slowness check</span><span>Speed test</span><span>Bufferbloat</span><span>Traceroute</span><span>Port check</span><span>DNS lookup</span><span>Wake-on-LAN</span><span>Subnet calculator</span><span>LAN speed test</span><span>One-click repair</span><span>Monitor & alerts</span><span>App usage</span><span>Saved Wi-Fi</span><span>PDF report</span><span>Network overview</span><span>Adapter diagnosis</span><span>IP scanner</span><span>Wi-Fi channel analyzer</span><span>Slowness check</span><span>Speed test</span><span>Bufferbloat</span><span>Traceroute</span><span>Port check</span><span>DNS lookup</span><span>Wake-on-LAN</span><span>Subnet calculator</span><span>LAN speed test</span><span>One-click repair</span><span>Monitor & alerts</span><span>App usage</span><span>Saved Wi-Fi</span><span>PDF report</span>
+</div></div>
 
-    <div class="g-band" id="install">
-      <span class="g-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 20h16"/></svg></span>
-      <div><h2 data-i18n="g_inst_t">התקנה בשלושה צעדים</h2><p data-i18n="g_inst_s">דקה מההורדה ועד הסריקה הראשונה</p></div>
-    </div>
-    <div class="g-cards">
-      <article class="g-card g-step"><span class="g-num">1</span><h3 data-i18n="g_i1_t">מורידים ומריצים</h3><p data-i18n="g_i1_p">ההתקנה מבקשת הרשאות מנהל – תיקוני רשת, מדידת תעבורה לפי תוכנה וסיסמאות Wi-Fi דורשים אותן.</p></article>
-      <article class="g-card g-step"><span class="g-num">2</span><h3 data-i18n="g_i2_t">מדליקים מיקום (ל-Wi-Fi)</h3><p data-i18n="g_i2_p">ב-Windows 11 החדש רשימת רשתות ה-Wi-Fi זמינה רק כששירותי המיקום פעילים. SensonirNET לא משתמשת במיקום – Windows פשוט דורש זאת.</p></article>
-      <article class="g-card g-step"><span class="g-num">3</span><h3 data-i18n="g_i3_t">פותחים ועובדים</h3><p data-i18n="g_i3_p">SensonirNET נפתחת על סקירת הרשת. כל הכלים – בתפריט הצד, ושם הלקוח נקבע בדף הדוחות.</p></article>
-    </div>
+<div class="n-wrap">
+  <div class="n-band" id="diagnose"><span class="g-ic g-indigo"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><div><h2 data-i18n="n_d_t">״האינטרנט איטי״ – אז איפה הבעיה?</h2><p data-i18n="n_d_s">בדיקת האיטיות מודדת כל חוליה בשרשרת ואומרת במילים פשוטות איפה היא נשברת</p></div></div>
+  <div class="n-chain">
+    <span class="n-pulse" aria-hidden="true"></span>
+    <div class="n-node"><span class="g-ic g-sky"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3 data-i18n="n_c1_t">המחשב</h3><p data-i18n="n_c1_p">כרטיס רשת, דרייבר, שגיאות</p><span class="n-ms">OK</span></div>
+    <div class="n-node n-bad"><span class="g-ic g-rose"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10.5 10.5 0 0 1 14 0"/><path d="M8.5 15.5a5.5 5.5 0 0 1 7 0"/><path d="M12 19h.01"/></svg></span><h3 data-i18n="n_c2_t">Wi-Fi / כבל</h3><p data-i18n="n_c2_p">אות, ערוץ צפוף, קצב קישור</p><span class="n-ms" dir="ltr">-79 dBm</span></div>
+    <div class="n-node"><span class="g-ic g-violet"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 16.5h.01M11 16.5h.01"/><path d="M8 9a6 6 0 0 1 8 0M5.5 6.5a10 10 0 0 1 13 0"/></svg></span><h3 data-i18n="n_c3_t">הראוטר</h3><p data-i18n="n_c3_p">פינג, ג׳יטר ואיבוד חבילות</p><span class="n-ms" dir="ltr">2 ms</span></div>
+    <div class="n-node"><span class="g-ic g-amber"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span><h3 data-i18n="n_c4_t">DNS</h3><p data-i18n="n_c4_p">השוואה מול Cloudflare / Google</p><span class="n-ms" dir="ltr">9 ms</span></div>
+    <div class="n-node"><span class="g-ic g-green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10v11M8 21h8"/><path d="M9 10l3-6 3 6"/><path d="M5.5 7.5a7 7 0 0 0 0 9M18.5 7.5a7 7 0 0 1 0 9"/></svg></span><h3 data-i18n="n_c5_t">ספק האינטרנט</h3><p data-i18n="n_c5_p">מסלול, MTU, מהירות ו-Bufferbloat</p><span class="n-ms" dir="ltr">940 Mbps</span></div>
+  </div>
+  <div class="n-verdict"><span class="g-ic g-rose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10.5 10.5 0 0 1 14 0"/><path d="M8.5 15.5a5.5 5.5 0 0 1 7 0"/><path d="M12 19h.01"/></svg></span><div><b><span data-i18n="n_v_t">הבעיה: ה-Wi-Fi.</span></b> <span data-i18n="n_v_p">אות חלש של ‎-79 dBm וחמש רשתות על אותו ערוץ. להזיז את הראוטר לערוץ 44 או להוסיף נקודת גישה ליד המחשב.</span></div></div>
 
-    <div class="g-band" id="compat">
-      <span class="g-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
-      <div><h2 data-i18n="g_comp_t">תאימות ופרטיות</h2><p data-i18n="g_comp_s">על מה זה רץ, ומה קורה עם המידע שלכם</p></div>
-    </div>
-    <div class="g-cards g-two">
-      <article class="g-card"><span class="g-ic g-sky"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><h3 data-i18n="g_c1_t">מחשבים ורשתות</h3><p data-i18n="g_c1_p">Windows 10 / 11 (64 ביט). כל כרטיס רשת קווי או אלחוטי, Wi-Fi 4 עד Wi-Fi 7 כולל 6GHz, וכל ראוטר.</p></article>
-      <article class="g-card"><span class="g-ic g-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3 data-i18n="g_c2_t">הכול נשאר אצלכם</h3><p data-i18n="g_c2_p">אין ענן, אין חשבון ואין איסוף נתונים. האינטרנט משמש רק לבדיקות שאתם מפעילים ולבדיקת עדכונים.</p></article>
-      <article class="g-card"><span class="g-ic g-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-2h14v2"/></svg></span><h3 data-i18n="g_c3_t">האחות של Sensonir</h3><p data-i18n="g_c3_p">Sensonir מנטרת את המחשב, SensonirNET את הרשת. אותו עיצוב, אותו מנגנון עדכונים – שתיהן חינמיות.</p></article>
-      <article class="g-card"><span class="g-ic g-indigo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-3M4 13a8 8 0 0 0 14.9 3"/><path d="M20 4v5h-5M4 20v-5h5"/></svg></span><h3 data-i18n="g_c4_t">עדכונים</h3><p data-i18n="g_c4_p">כשיוצאת גרסה חדשה נפתח חלון ששואל אם לעדכן. הקובץ נבדק לפני ההתקנה, וההגדרות וההיסטוריה נשמרות.</p></article>
-    </div>
+  <div class="n-band" id="tools"><span class="g-ic g-violet"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><h2 data-i18n="n_t_t">מה יש בפנים</h2><p data-i18n="n_t_s">מה שטכנאי רשתות עושה ביום עבודה – כל אחד בדף משלו</p></div></div>
 
-    <div class="g-note" id="help">
-      <span class="g-ic g-amber"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg></span>
-      <div>
-        <h2 data-i18n="g_help_t">Windows חוסם או מזהיר בהתקנה?</h2>
-        <p data-i18n="g_help_p">SensonirNET חינמית ולכן לא חתומה בתעודה דיגיטלית בתשלום. לכן Windows עשוי להגיב באחת משתי דרכים:</p>
-        <p data-i18n-html="g_help_ss"><b>'Windows protected your PC'</b> (SmartScreen) – לוחצים על More info ואז על Run anyway.</p>
-        <p data-i18n-html="g_help_sac"><b>'Smart App Control blocked an app'</b> או 'blocked by your organization's Device Guard policy' – זו הגנת Smart App Control, שחוסמת כל תוכנה לא חתומה, ואין בה אפשרות לאשר תוכנה אחת. בודקים אם היא פעילה ב-Windows Security ← App &amp; browser control ← Smart App Control. האפשרות היחידה היא לכבות אותה – זה משפיע על כל המחשב, ולכן ההחלטה שלכם.</p>
-        <div class="g-actions">
-          <a class="g-btn g-btn-main" href="download/" data-dl><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 20h16"/></svg><span data-i18n="g_k1">הורדת הגרסה האחרונה</span></a>
-          <a class="g-btn" href="https://www.fiberfix.co.il/contact.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span data-i18n="g_k2">צריכים עזרה? דברו איתנו</span></a>
-        </div>
-      </div>
+  <div class="n-show">
+    <div class="n-text">
+      <span class="n-tag" style="--t:var(--t-indigo)"><span class="g-ic g-indigo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10.5 10.5 0 0 1 14 0"/><path d="M8.5 15.5a5.5 5.5 0 0 1 7 0"/><path d="M12 19h.01"/></svg></span><span data-i18n="n_s1_k">מנתח ערוצי Wi-Fi</span></span>
+      <h3 data-i18n="n_s1_t">רואים את האוויר – לא מנחשים</h3>
+      <p data-i18n="n_s1_p">כל רשת בסביבה מצוירת כגבעה ברוחב הערוץ האמיתי שלה (20 עד 320MHz), כך שרואים מיד מי מתנגש במי.</p>
+      <ul class="n-list">
+        <li><span data-i18n="n_s1_1">2.4, 5 ו-6GHz, כולל אזור DFS</span></li>
+        <li><span data-i18n="n_s1_2">פס צבעוני: פנוי / קל / עמוס / צפוף לכל ערוץ</span></li>
+        <li><span data-i18n="n_s1_3">המלצה על הערוץ והרוחב הטובים ביותר – לפי הערוצים המותרים במדינה</span></li>
+        <li><span data-i18n="n_s1_4">Walk test: מסתובבים עם הלפטופ ורואים איפה האות נופל</span></li>
+      </ul>
     </div>
-</section>
+    <div class="n-shot"><img class="shot-dark" src="assets/shots/wifi_dark.webp" alt="גרף ערוצי Wi-Fi" loading="lazy" width="1440" height="900"><img class="shot-light" src="assets/shots/wifi_light.webp" alt="גרף ערוצי Wi-Fi" loading="lazy" width="1440" height="900"></div>
+  </div>
+
+  <div class="n-show n-flip">
+    <div class="n-text">
+      <span class="n-tag" style="--t:var(--t-violet)"><span class="g-ic g-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><span data-i18n="n_s2_k">סורק IP</span></span>
+      <h3 data-i18n="n_s2_t">כל מכשיר ברשת, לפי הסדר</h3>
+      <p data-i18n="n_s2_p">הכתובות 1–254 בטבלה אחת מסודרת – גם מכשירים שחוסמים Ping נמצאים דרך ARP.</p>
+      <ul class="n-list">
+        <li><span data-i18n="n_s2_1">שם (DNS / NetBIOS / mDNS), MAC ויצרן</span></li>
+        <li><span data-i18n="n_s2_2">זיהוי סוג: ראוטר, NAS, מצלמות ו-NVR, מדפסות, טלוויזיות, IoT</span></li>
+        <li><span data-i18n="n_s2_3">שירותים פתוחים, ודף הניהול בלחיצה כפולה</span></li>
+        <li><span data-i18n="n_s2_4">Wake-on-LAN, ייצוא CSV ומעקב אחרי מכשיר</span></li>
+      </ul>
+    </div>
+    <div class="n-shot"><img class="shot-dark" src="assets/shots/scanner_dark.webp" alt="סורק ה-IP של SensonirNET" loading="lazy" width="1440" height="900"><img class="shot-light" src="assets/shots/scanner_light.webp" alt="סורק ה-IP של SensonirNET" loading="lazy" width="1440" height="900"></div>
+  </div>
+
+  <div class="n-show">
+    <div class="n-text">
+      <span class="n-tag" style="--t:var(--t-sky)"><span class="g-ic g-sky"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span data-i18n="n_s3_k">סקירת רשת</span></span>
+      <h3 data-i18n="n_s3_t">כל פרטי הרשת במסך אחד</h3>
+      <p data-i18n="n_s3_p">בוחרים כרטיס רשת ומקבלים הכול – בלי ipconfig ובלי לחפש בהגדרות.</p>
+      <ul class="n-list">
+        <li><span data-i18n="n_s3_1">IP, Gateway, DNS, DHCP וחכירה, IPv6, IP ציבורי וספק</span></li>
+        <li><span data-i18n="n_s3_2">פרטי Wi-Fi: אות, ערוץ, רוחב, תקן, קצבים ואבטחה</span></li>
+        <li><span data-i18n="n_s3_3">אבחון כרטיס: 100Mb במקום גיגה, CRC, Half duplex, דרייבר ישן</span></li>
+      </ul>
+    </div>
+    <div class="n-shot"><img class="shot-dark" src="assets/shots/overview_dark.webp" alt="סקירת הרשת של SensonirNET" loading="lazy" width="1440" height="900"><img class="shot-light" src="assets/shots/overview_light.webp" alt="סקירת הרשת של SensonirNET" loading="lazy" width="1440" height="900"></div>
+  </div>
+
+  <div class="n-show n-flip">
+    <div class="n-text">
+      <span class="n-tag" style="--t:var(--t-green)"><span class="g-ic g-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><span data-i18n="n_s4_k">ארגז כלים</span></span>
+      <h3 data-i18n="n_s4_t">הכלים היומיומיים – בעיצוב שנעים לעבוד איתו</h3>
+      <ul class="n-list">
+        <li><span data-i18n="n_s4_1">Ping רציף עם גרף, Traceroute עם זמן ואיבוד לכל קפיצה</span></li>
+        <li><span data-i18n="n_s4_2">בדיקת פורטים, DNS Lookup מול כל שרת, Wake-on-LAN, מחשבון Subnet</span></li>
+        <li><span data-i18n="n_s4_3">בדיקת מהירות אינטרנט עם Bufferbloat, ובדיקת מהירות LAN בין שני מחשבים</span></li>
+      </ul>
+    </div>
+    <div class="n-shot"><img class="shot-dark" src="assets/shots/tools_dark.webp" alt="ארגז הכלים של SensonirNET" loading="lazy" width="1440" height="900"><img class="shot-light" src="assets/shots/tools_light.webp" alt="ארגז הכלים של SensonirNET" loading="lazy" width="1440" height="900"></div>
+  </div>
+
+  <div class="n-grid">
+    <article class="n-card"><span class="g-ic g-amber"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><h3 data-i18n="n_g1_t">תיקון רשת בלחיצה</h3><p data-i18n="n_g1_p">ניקוי DNS, חידוש IP, איפוס Winsock ו-TCP/IP, DNS ציבורי, הסרת Proxy – עם גיבוי ונקודת שחזור לפני כל שינוי.</p></article>
+    <article class="n-card"><span class="g-ic g-rose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span><h3 data-i18n="n_g2_t">ניטור והתראות</h3><p data-i18n="n_g2_p">התראה ליד השעון כשמכשיר חדש מצטרף, כשמכשיר חשוב נופל או כשהאינטרנט נופל.</p></article>
+    <article class="n-card"><span class="g-ic g-violet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3 data-i18n="n_g3_t">מי צורך את האינטרנט</h3><p data-i18n="n_g3_p">תעבורה חיה לפי תוכנה – TCP ו-UDP, כולל וידאו ומשחקים – ישר מהקרנל של Windows.</p></article>
+    <article class="n-card"><span class="g-ic g-amber"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="3.5"/><path d="M10 13l9-9M16 7l3 3M14 9l2 2"/></svg></span><h3 data-i18n="n_g4_t">רשתות Wi-Fi שמורות</h3><p data-i18n="n_g4_p">כל הרשתות שהמחשב זוכר והסיסמאות שלהן – העתקה, ייצוא ושכחת רשת.</p></article>
+    <article class="n-card"><span class="g-ic g-sky"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><h3 data-i18n="n_g5_t">אבחון כרטיסי רשת</h3><p data-i18n="n_g5_p">מהירות קישור, Duplex, שגיאות, דרייבר, חיסכון בחשמל וכל הגדרות הדרייבר – עם המלצה.</p></article>
+    <article class="n-card"><span class="g-ic g-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></span><h3 data-i18n="n_g6_t">היסטוריה לפי לקוח</h3><p data-i18n="n_g6_p">כל בדיקה נשמרת תחת שם הלקוח או האתר – חוזרים אליה בכל רגע.</p></article>
+  </div>
+
+  <div class="n-band" id="report"><span class="g-ic g-indigo"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><div><h2 data-i18n="n_r_t">דוח PDF ללקוח</h2><p data-i18n="n_r_s">מסיימים עבודה ומשאירים מסמך מקצועי</p></div></div>
+  <div class="n-report">
+    <div class="n-text">
+      <h3 data-i18n="n_r_h">מה מצאת, מה תיקנת, ומה כדאי לעשות</h3>
+      <ul class="n-list">
+        <li><span data-i18n="n_r_1">בוחרים תוצאות מההיסטוריה: סריקה, ניתוח Wi-Fi, בדיקת איטיות, מהירות</span></li>
+        <li><span data-i18n="n_r_2">גרפי ערוצים, טבלאות וממצאים צבועים – מוכן להדפסה ולשליחה</span></li>
+        <li><span data-i18n="n_r_3">השם, החברה והטלפון שלכם בראש הדוח</span></li>
+      </ul>
+    </div>
+    <div class="n-paper" aria-hidden="true">
+      <div class="n-page"><i class="h"></i><i></i><i style="width:80%"></i><i style="width:60%"></i><i class="a"></i><i></i><i style="width:70%"></i></div>
+      <div class="n-page"><i class="h"></i><i style="width:70%"></i>
+        <svg viewBox="0 0 200 70"><path d="M8,70 C10,70 10,16 16,16 L60,16 C66,16 66,70 68,70 Z" fill="#22d9f7" fill-opacity=".25" stroke="#0789ad" stroke-width="1.6"/><path d="M50,70 C52,70 52,38 57,38 L90,38 C95,38 95,70 97,70 Z" fill="#b08cff" fill-opacity=".2" stroke="#7c4ddb" stroke-width="1.3"/><path d="M118,70 C120,70 120,28 125,28 L160,28 C165,28 165,70 167,70 Z" fill="#f5b455" fill-opacity=".22" stroke="#b96a00" stroke-width="1.3"/></svg>
+        <i class="a"></i><i></i><i style="width:85%"></i><i style="width:65%"></i><i></i><i style="width:75%"></i></div>
+    </div>
+  </div>
+
+  <div class="n-band" id="family"><span class="g-ic g-green"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><h2 data-i18n="n_fm_t">המשפחה של FiberFix</h2><p data-i18n="n_fm_s">אותו עיצוב, אותו מנגנון עדכונים – כולן חינמיות</p></div></div>
+  <div class="n-family">
+    <a class="n-app n-here" href="#main-content"><img src="assets/mark-420.png" alt=""><div><b>SensonirNET</b><span data-i18n="n_a1">הרשת: אבחון, סריקה, Wi-Fi ותיקון</span></div></a>
+    <a class="n-app" href="https://sensonir.fiberfix.co.il/"><img src="https://sensonir.fiberfix.co.il/assets/mark-420.png" alt=""><div><b>Sensonir</b><span data-i18n="n_a2">המחשב: חיישנים, טמפרטורות, מאווררים ופאנל למסך שני</span></div></a>
+    <a class="n-app" href="https://guardnir.fiberfix.co.il/"><img src="https://guardnir.fiberfix.co.il/assets/mark-420.png" alt="" onerror="this.style.visibility='hidden'"><div><b>Guardnir</b><span data-i18n="n_a3">מצלמות האבטחה: צפייה חיה, הקלטות והתראות</span></div></a>
+  </div>
+
+  <div class="n-band" id="help"><span class="g-ic g-amber"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg></span><div><h2 data-i18n="n_h_t">התקנה ושאלות</h2><p data-i18n="n_h_s">דקה מההורדה ועד הסריקה הראשונה</p></div></div>
+  <div class="n-faq">
+    <details open><summary><span data-i18n="n_q1">איך מתקינים?</span></summary><div class="n-a"><p data-i18n="n_a1q">מורידים, מריצים ולוחצים 'כן' בחלון ההרשאות. SensonirNET רצה כמנהל – תיקוני רשת, תעבורה לפי תוכנה וסיסמאות Wi-Fi דורשים זאת.</p></div></details>
+    <details><summary><span data-i18n="n_q2">למה רשימת ה-Wi-Fi ריקה?</span></summary><div class="n-a"><p data-i18n="n_a2q">ב-Windows 11 החדש רשימת הרשתות זמינה רק כששירותי המיקום פעילים: הגדרות ← פרטיות ואבטחה ← מיקום ← להדליק את 'שירותי מיקום' ואת 'גישה של אפליקציות שולחן עבודה'. SensonirNET לא משתמשת במיקום ולא שומרת אותו – Windows פשוט דורש זאת. יש בתוכנה כפתור שפותח את המסך הזה.</p></div></details>
+    <details><summary><span data-i18n="n_q3">Windows חוסם או מזהיר בהתקנה?</span></summary><div class="n-a"><p data-i18n-html="g_help_ss"><b>'Windows protected your PC'</b> (SmartScreen) – לוחצים על More info ואז על Run anyway.</p><p data-i18n-html="g_help_sac"><b>'Smart App Control blocked an app'</b> – זו הגנת Smart App Control, שחוסמת כל תוכנה לא חתומה. האפשרות היחידה היא לכבות אותה (Windows Security ← App &amp; browser control ← Smart App Control) – זה משפיע על כל המחשב, ולכן ההחלטה שלכם.</p></div></details>
+    <details><summary><span data-i18n="n_q4">מה קורה עם המידע שלי?</span></summary><div class="n-a"><p data-i18n="n_a4q">הכול נשאר במחשב: אין ענן, אין חשבון ואין איסוף נתונים. האינטרנט משמש רק לבדיקות שאתם מפעילים (פינג, מהירות, DNS) ולבדיקת עדכונים.</p></div></details>
+    <details><summary><span data-i18n="n_q5">איך מתעדכנים?</span></summary><div class="n-a"><p data-i18n="n_a5q">כשיוצאת גרסה חדשה נפתח בתוכנה חלון ששואל אם לעדכן. הקובץ נבדק (SHA-256) לפני ההתקנה, וההגדרות וההיסטוריה נשמרות.</p></div></details>
+  </div>
+
+  <section class="n-cta">
+    <h2 data-i18n="n_cta_t">הכלי שתמיד רצית בתיק הטכנאי</h2>
+    <p data-i18n="n_cta_p">חינם, בלי פרסומות ובלי חשבון. Windows 10 / 11 (64 ביט).</p>
+    <div class="g-actions">
+      <a class="g-btn g-btn-main" href="download/" data-dl><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 20h16"/></svg><span data-i18n="g_dl_cta">הורדת SensonirNET</span></a>
+      <a class="g-btn" href="https://www.fiberfix.co.il/contact.html"><span data-i18n="g_k2">צריכים עזרה? דברו איתנו</span></a>
+    </div>
+  </section>
+</div>
 </main>
 <footer><span data-i18n="footer_txt">© FiberFix 2026 · כל הזכויות שמורות</span> &nbsp;·&nbsp; <a href="https://www.fiberfix.co.il/" data-i18n="f_ff">אתר FiberFix</a> &nbsp;·&nbsp; <a href="https://sensonir.fiberfix.co.il/">Sensonir</a> &nbsp;·&nbsp; <a href="https://guardnir.fiberfix.co.il/">Guardnir</a> &nbsp;·&nbsp; <a href="https://fabnir.com/">Fabnir</a> &nbsp;·&nbsp; <a href="https://www.fiberfix.co.il/contact.html" data-i18n="nav_contact">צור קשר</a></footer>
 <script>
 window.FAB_TITLES = { he:"SensonirNET – תוכנת רשתות חינמית לטכנאים | FiberFix", en:"SensonirNET – free network toolkit for technicians | FiberFix" };
 window.FAB_PAGE_T = {
-  g_f1_t:{he:"כל פרטי הרשת במסך אחד",en:"Every network detail on one screen"},
-  g_f1_p:{he:"בוחרים רשת ורואים הכול: כתובות, Gateway, DNS, DHCP וחכירה, IP ציבורי וספק, קישור, ופרטי Wi-Fi מלאים.",en:"Pick a network and see everything: addresses, gateway, DNS, DHCP and lease, public IP and provider, link, and full Wi-Fi details."},
-  g_f2_t:{he:"אבחון כרטיסי רשת",en:"Adapter diagnosis"},
-  g_f2_p:{he:"קישור 100Mb במקום גיגה, שגיאות CRC, Half duplex, דרייבר ישן, חיסכון בחשמל – וכל הגדרות הדרייבר עם המלצה.",en:"100 Mb instead of gigabit, CRC errors, half duplex, an old driver, power saving – and every driver setting with advice."},
-  g_f3_t:{he:"סורק IP",en:"IP scanner"},
-  g_f3_p:{he:"כל הכתובות 1–254 לפי הסדר: שם, MAC, יצרן, סוג מכשיר, זמן תגובה ושירותים פתוחים – גם מכשירים שחוסמים Ping.",en:"Every address 1-254 in order: name, MAC, maker, device type, response time and open services – even devices that block ping."},
-  g_f4_t:{he:"מנתח ערוצי Wi-Fi",en:"Wi-Fi channel analyzer"},
-  g_f4_p:{he:"גרף מעוצב של כל הרשתות ברוחב הערוץ האמיתי – רואים התנגשויות, ערוצים תפוסים ופנויים, והמלצה על הערוץ הטוב ביותר.",en:"A designed graph of every network at its real channel width – see overlaps, busy and free channels, and the best channel to use."},
-  g_f5_t:{he:"בדיקת איטיות",en:"Slowness check"},
-  g_f5_p:{he:"מודדת כל חוליה – המחשב, ה-Wi-Fi או הכבל, הראוטר, DNS והספק – ואומרת במילים פשוטות איפה הבעיה ומה לעשות.",en:"Measures every link – the computer, Wi-Fi or cable, router, DNS and provider – and says in plain words where the problem is."},
-  g_f6_t:{he:"ארגז כלים ותיקון רשת",en:"Toolbox and network repair"},
-  g_f6_p:{he:"Ping, Traceroute, פורטים, DNS, Wake-on-LAN, מחשבון Subnet, בדיקות מהירות – ותיקונים בלחיצה, עם גיבוי לפני כל שינוי.",en:"Ping, traceroute, ports, DNS, Wake-on-LAN, subnet calculator, speed tests – and one-click repairs, with a backup before every change."},
-  g_f7_t:{he:"ניטור והתראות",en:"Monitoring and alerts"},
-  g_f7_p:{he:"התראה כשמכשיר חדש מצטרף לרשת, כשמכשיר חשוב נופל או כשהאינטרנט נופל – ומי צורך את האינטרנט, לפי תוכנה.",en:"An alert when a new device joins, an important device drops or the internet goes down – and who uses the internet, per program."},
-  g_f8_t:{he:"דוח PDF ללקוח",en:"PDF report for the customer"},
-  g_f8_p:{he:"כל בדיקה נשמרת תחת שם הלקוח. בוחרים תוצאות ומפיקים דוח מקצועי עם הממצאים, הגרפים ופרטי הטכנאי.",en:"Every check is saved under the customer's name. Pick results and create a professional report with findings, graphs and your details."},
-  g_f9_t:{he:"רשתות Wi-Fi שמורות",en:"Saved Wi-Fi networks"},
-  g_f9_p:{he:"כל הרשתות שהמחשב זוכר והסיסמאות שלהן – העתקה, ייצוא ושכחת רשת.",en:"Every network the computer remembers and its password – copy, export and forget."},
-  g_i1_t:{he:"מורידים ומריצים",en:"Download and run"},
-  g_i1_p:{he:"ההתקנה מבקשת הרשאות מנהל – תיקוני רשת, מדידת תעבורה לפי תוכנה וסיסמאות Wi-Fi דורשים אותן.",en:"Setup asks for administrator rights – network repairs, traffic per program and Wi-Fi passwords need them."},
-  g_i2_t:{he:"מדליקים מיקום (ל-Wi-Fi)",en:"Turn on Location (for Wi-Fi)"},
-  g_i2_p:{he:"ב-Windows 11 החדש רשימת רשתות ה-Wi-Fi זמינה רק כששירותי המיקום פעילים. SensonirNET לא משתמשת במיקום – Windows פשוט דורש זאת.",en:"On new Windows 11, the Wi-Fi network list is available only while Location is on. SensonirNET does not use your location – Windows simply requires it."},
-  g_i3_t:{he:"פותחים ועובדים",en:"Open and work"},
-  g_i3_p:{he:"SensonirNET נפתחת על סקירת הרשת. כל הכלים – בתפריט הצד, ושם הלקוח נקבע בדף הדוחות.",en:"SensonirNET opens on the network overview. Every tool is in the side menu, and the customer name is set on the Reports page."},
-  g_c1_t:{he:"מחשבים ורשתות",en:"Computers and networks"},
-  g_c1_p:{he:"Windows 10 / 11 (64 ביט). כל כרטיס רשת קווי או אלחוטי, Wi-Fi 4 עד Wi-Fi 7 כולל 6GHz, וכל ראוטר.",en:"Windows 10 / 11 (64-bit). Any wired or wireless adapter, Wi-Fi 4 to Wi-Fi 7 including 6 GHz, and any router."},
-  g_c2_t:{he:"הכול נשאר אצלכם",en:"Everything stays with you"},
-  g_c2_p:{he:"אין ענן, אין חשבון ואין איסוף נתונים. האינטרנט משמש רק לבדיקות שאתם מפעילים ולבדיקת עדכונים.",en:"No cloud, no account and no data collection. The internet is used only for tests you run and for the update check."},
-  g_c3_t:{he:"האחות של Sensonir",en:"Sensonir's sister app"},
-  g_c3_p:{he:"Sensonir מנטרת את המחשב, SensonirNET את הרשת. אותו עיצוב, אותו מנגנון עדכונים – שתיהן חינמיות.",en:"Sensonir monitors the computer, SensonirNET the network. Same design, same updates – both free."},
-  g_c4_t:{he:"עדכונים",en:"Updates"},
-  g_c4_p:{he:"כשיוצאת גרסה חדשה נפתח חלון ששואל אם לעדכן. הקובץ נבדק לפני ההתקנה, וההגדרות וההיסטוריה נשמרות.",en:"When a new version is out, a window asks whether to update. The file is checked before it is installed, and your settings and history are kept."},
-  g_label:{he:"תוכנות מבית FiberFix",en:"Software by FiberFix"},
-  g_h1:{he:"SensonirNET – כל מה שטכנאי רשתות צריך",en:"SensonirNET – everything a network technician needs"},
-  g_sub:{he:"אבחון רשת קווית ואלחוטית, סורק IP, מנתח ערוצי Wi-Fi, בדיקת איטיות, תיקון רשת ודוח PDF ללקוח. חינם, בלי פרסומות ובלי חשבון",en:"Wired and wireless network diagnosis, IP scanner, Wi-Fi channel analyzer, slowness check, network repair and a PDF report for the customer. Free, no ads and no account"},
+  n_chip:{he:"תוכנות מבית FiberFix · האחות של Sensonir",en:"Software by FiberFix · Sensonir's sister app"},
+  n_h1a:{he:"כל הרשת.",en:"The whole network."},
+  n_h1b:{he:"תוכנה אחת.",en:"One app."},
+  n_sub:{he:"SensonirNET היא ארגז הכלים של טכנאי הרשתות: מאבחנת רשת קווית ואלחוטית, סורקת כל מכשיר, מנתחת ערוצי Wi-Fi, מוצאת למה האינטרנט איטי ומפיקה דוח PDF ללקוח. חינם, בלי פרסומות ובלי חשבון.",en:"SensonirNET is the network technician's toolbox: it diagnoses wired and wireless networks, scans every device, analyzes Wi-Fi channels, finds why the internet is slow and creates a PDF report for the customer. Free, no ads and no account."},
   g_dl_cta:{he:"הורדת SensonirNET",en:"Download SensonirNET"},
-  g_more:{he:"מה בתוכנה",en:"See what's inside"},
-  g_r3v:{he:"Windows 10 / 11 (64 ביט)",en:"Windows 10 / 11 (64-bit)"},
-  g_feat_t:{he:"מה בתוכנה",en:"What's inside"},
-  g_feat_s:{he:"כל מה שטכנאי רשתות צריך – בתוכנה אחת",en:"Everything a network technician needs – in one program"},
-  g_inst_t:{he:"התקנה בשלושה צעדים",en:"Install in three steps"},
-  g_inst_s:{he:"דקה מההורדה ועד הסריקה הראשונה",en:"A minute from download to the first scan"},
-  g_comp_t:{he:"תאימות ופרטיות",en:"Compatibility and privacy"},
-  g_comp_s:{he:"על מה זה רץ, ומה קורה עם המידע שלכם",en:"What it runs on, and what happens to your data"},
-  g_help_t:{he:"Windows חוסם או מזהיר בהתקנה?",en:"Windows blocks or warns during install?"},
-  g_help_p:{he:"SensonirNET חינמית ולכן לא חתומה בתעודה דיגיטלית בתשלום. לכן Windows עשוי להגיב באחת משתי דרכים:",en:"SensonirNET is free, so it is not signed with a paid digital certificate. Windows may react in one of two ways:"},
+  n_more:{he:"מה יש בפנים",en:"See what's inside"},
+  n_fa:{he:"12 כלים במקום אחד",en:"12 tools in one place"},
+  n_fb:{he:"Wi-Fi 4 עד Wi-Fi 7 כולל 6GHz",en:"Wi-Fi 4 to Wi-Fi 7 incl. 6 GHz"},
+  n_fc:{he:"Windows 10 / 11",en:"Windows 10 / 11"},
+  n_fl1:{he:"אות חזק · ערוץ 36",en:"Strong signal · ch 36"},
+  n_fl2:{he:"מכשירים ברשת",en:"devices on the network"},
+  n_fl3:{he:"פינג לאינטרנט",en:"internet ping"},
+  n_d_t:{he:"״האינטרנט איטי״ – אז איפה הבעיה?",en:"\"The internet is slow\" – so where is the problem?"},
+  n_d_s:{he:"בדיקת האיטיות מודדת כל חוליה בשרשרת ואומרת במילים פשוטות איפה היא נשברת",en:"The slowness check measures every link of the chain and says in plain words where it breaks"},
+  n_c1_t:{he:"המחשב",en:"This computer"},
+  n_c1_p:{he:"כרטיס רשת, דרייבר, שגיאות",en:"Adapter, driver, errors"},
+  n_c2_t:{he:"Wi-Fi / כבל",en:"Wi-Fi / cable"},
+  n_c2_p:{he:"אות, ערוץ צפוף, קצב קישור",en:"Signal, busy channel, link rate"},
+  n_c3_t:{he:"הראוטר",en:"The router"},
+  n_c3_p:{he:"פינג, ג׳יטר ואיבוד חבילות",en:"Ping, jitter and loss"},
+  n_c4_t:{he:"DNS",en:"DNS"},
+  n_c4_p:{he:"השוואה מול Cloudflare / Google",en:"Compared with Cloudflare / Google"},
+  n_c5_t:{he:"ספק האינטרנט",en:"The provider"},
+  n_c5_p:{he:"מסלול, MTU, מהירות ו-Bufferbloat",en:"Route, MTU, speed and bufferbloat"},
+  n_v_t:{he:"הבעיה: ה-Wi-Fi.",en:"The problem: the Wi-Fi."},
+  n_v_p:{he:"אות חלש של ‎-79 dBm וחמש רשתות על אותו ערוץ. להזיז את הראוטר לערוץ 44 או להוסיף נקודת גישה ליד המחשב.",en:"A weak -79 dBm signal and five networks on the same channel. Move the router to channel 44 or add an access point near this computer."},
+  n_t_t:{he:"מה יש בפנים",en:"What's inside"},
+  n_t_s:{he:"מה שטכנאי רשתות עושה ביום עבודה – כל אחד בדף משלו",en:"What a network technician does on a working day – each on its own page"},
+  n_s1_k:{he:"מנתח ערוצי Wi-Fi",en:"Wi-Fi channel analyzer"},
+  n_s1_t:{he:"רואים את האוויר – לא מנחשים",en:"See the air – don't guess"},
+  n_s1_p:{he:"כל רשת בסביבה מצוירת כגבעה ברוחב הערוץ האמיתי שלה (20 עד 320MHz), כך שרואים מיד מי מתנגש במי.",en:"Every network around is drawn as a hill at its real channel width (20 to 320 MHz), so you see at once who overlaps whom."},
+  n_s1_1:{he:"2.4, 5 ו-6GHz, כולל אזור DFS",en:"2.4, 5 and 6 GHz, including the DFS range"},
+  n_s1_2:{he:"פס צבעוני: פנוי / קל / עמוס / צפוף לכל ערוץ",en:"A colored bar: free / light / busy / crowded per channel"},
+  n_s1_3:{he:"המלצה על הערוץ והרוחב הטובים ביותר – לפי הערוצים המותרים במדינה",en:"The best channel and width – within the channels allowed in your country"},
+  n_s1_4:{he:"Walk test: מסתובבים עם הלפטופ ורואים איפה האות נופל",en:"Walk test: walk around with the laptop and see where the signal drops"},
+  n_s2_k:{he:"סורק IP",en:"IP scanner"},
+  n_s2_t:{he:"כל מכשיר ברשת, לפי הסדר",en:"Every device on the network, in order"},
+  n_s2_p:{he:"הכתובות 1–254 בטבלה אחת מסודרת – גם מכשירים שחוסמים Ping נמצאים דרך ARP.",en:"Addresses 1-254 in one ordered table – even devices that block ping are found through ARP."},
+  n_s2_1:{he:"שם (DNS / NetBIOS / mDNS), MAC ויצרן",en:"Name (DNS / NetBIOS / mDNS), MAC and maker"},
+  n_s2_2:{he:"זיהוי סוג: ראוטר, NAS, מצלמות ו-NVR, מדפסות, טלוויזיות, IoT",en:"Type detection: router, NAS, cameras and NVRs, printers, TVs, IoT"},
+  n_s2_3:{he:"שירותים פתוחים, ודף הניהול בלחיצה כפולה",en:"Open services, and the device's admin page on double-click"},
+  n_s2_4:{he:"Wake-on-LAN, ייצוא CSV ומעקב אחרי מכשיר",en:"Wake-on-LAN, CSV export and watching a device"},
+  n_s3_k:{he:"סקירת רשת",en:"Network overview"},
+  n_s3_t:{he:"כל פרטי הרשת במסך אחד",en:"Every network detail on one screen"},
+  n_s3_p:{he:"בוחרים כרטיס רשת ומקבלים הכול – בלי ipconfig ובלי לחפש בהגדרות.",en:"Pick an adapter and get everything – no ipconfig and no digging in settings."},
+  n_s3_1:{he:"IP, Gateway, DNS, DHCP וחכירה, IPv6, IP ציבורי וספק",en:"IP, gateway, DNS, DHCP and lease, IPv6, public IP and provider"},
+  n_s3_2:{he:"פרטי Wi-Fi: אות, ערוץ, רוחב, תקן, קצבים ואבטחה",en:"Wi-Fi details: signal, channel, width, standard, rates and security"},
+  n_s3_3:{he:"אבחון כרטיס: 100Mb במקום גיגה, CRC, Half duplex, דרייבר ישן",en:"Adapter diagnosis: 100 Mb instead of gigabit, CRC, half duplex, old driver"},
+  n_s4_k:{he:"ארגז כלים",en:"Toolbox"},
+  n_s4_t:{he:"הכלים היומיומיים – בעיצוב שנעים לעבוד איתו",en:"The everyday tools – designed to be a pleasure"},
+  n_s4_1:{he:"Ping רציף עם גרף, Traceroute עם זמן ואיבוד לכל קפיצה",en:"Continuous ping with a graph, traceroute with time and loss per hop"},
+  n_s4_2:{he:"בדיקת פורטים, DNS Lookup מול כל שרת, Wake-on-LAN, מחשבון Subnet",en:"Port check, DNS lookup against any server, Wake-on-LAN, subnet calculator"},
+  n_s4_3:{he:"בדיקת מהירות אינטרנט עם Bufferbloat, ובדיקת מהירות LAN בין שני מחשבים",en:"Internet speed test with bufferbloat, and a LAN speed test between two PCs"},
+  n_g1_t:{he:"תיקון רשת בלחיצה",en:"One-click network repair"},
+  n_g1_p:{he:"ניקוי DNS, חידוש IP, איפוס Winsock ו-TCP/IP, DNS ציבורי, הסרת Proxy – עם גיבוי ונקודת שחזור לפני כל שינוי.",en:"Flush DNS, renew IP, reset Winsock and TCP/IP, public DNS, remove a proxy – with a backup and a restore point before every change."},
+  n_g2_t:{he:"ניטור והתראות",en:"Monitoring and alerts"},
+  n_g2_p:{he:"התראה ליד השעון כשמכשיר חדש מצטרף, כשמכשיר חשוב נופל או כשהאינטרנט נופל.",en:"An alert next to the clock when a new device joins, an important device drops or the internet goes down."},
+  n_g3_t:{he:"מי צורך את האינטרנט",en:"Who uses the internet"},
+  n_g3_p:{he:"תעבורה חיה לפי תוכנה – TCP ו-UDP, כולל וידאו ומשחקים – ישר מהקרנל של Windows.",en:"Live traffic per program – TCP and UDP, including video and games – straight from the Windows kernel."},
+  n_g4_t:{he:"רשתות Wi-Fi שמורות",en:"Saved Wi-Fi networks"},
+  n_g4_p:{he:"כל הרשתות שהמחשב זוכר והסיסמאות שלהן – העתקה, ייצוא ושכחת רשת.",en:"Every network the computer remembers and its password – copy, export and forget."},
+  n_g5_t:{he:"אבחון כרטיסי רשת",en:"Adapter diagnosis"},
+  n_g5_p:{he:"מהירות קישור, Duplex, שגיאות, דרייבר, חיסכון בחשמל וכל הגדרות הדרייבר – עם המלצה.",en:"Link speed, duplex, errors, driver, power saving and every driver setting – with advice."},
+  n_g6_t:{he:"היסטוריה לפי לקוח",en:"History per customer"},
+  n_g6_p:{he:"כל בדיקה נשמרת תחת שם הלקוח או האתר – חוזרים אליה בכל רגע.",en:"Every check is saved under the customer or site name – come back to it any time."},
+  n_r_t:{he:"דוח PDF ללקוח",en:"A PDF report for the customer"},
+  n_r_s:{he:"מסיימים עבודה ומשאירים מסמך מקצועי",en:"Finish the job and leave a professional document"},
+  n_r_h:{he:"מה מצאת, מה תיקנת, ומה כדאי לעשות",en:"What you found, what you fixed and what to do next"},
+  n_r_1:{he:"בוחרים תוצאות מההיסטוריה: סריקה, ניתוח Wi-Fi, בדיקת איטיות, מהירות",en:"Pick results from the history: scan, Wi-Fi analysis, slowness check, speed"},
+  n_r_2:{he:"גרפי ערוצים, טבלאות וממצאים צבועים – מוכן להדפסה ולשליחה",en:"Channel graphs, tables and colored findings – ready to print and send"},
+  n_r_3:{he:"השם, החברה והטלפון שלכם בראש הדוח",en:"Your name, company and phone at the top of the report"},
+  n_fm_t:{he:"המשפחה של FiberFix",en:"The FiberFix family"},
+  n_fm_s:{he:"אותו עיצוב, אותו מנגנון עדכונים – כולן חינמיות",en:"Same design, same updates – all of them free"},
+  n_a1:{he:"הרשת: אבחון, סריקה, Wi-Fi ותיקון",en:"The network: diagnosis, scanning, Wi-Fi and repair"},
+  n_a2:{he:"המחשב: חיישנים, טמפרטורות, מאווררים ופאנל למסך שני",en:"The computer: sensors, temperatures, fans and a second-screen panel"},
+  n_a3:{he:"מצלמות האבטחה: צפייה חיה, הקלטות והתראות",en:"Security cameras: live view, recordings and alerts"},
+  n_h_t:{he:"התקנה ושאלות",en:"Install and questions"},
+  n_h_s:{he:"דקה מההורדה ועד הסריקה הראשונה",en:"A minute from download to the first scan"},
+  n_q1:{he:"איך מתקינים?",en:"How do I install it?"},
+  n_a1q:{he:"מורידים, מריצים ולוחצים 'כן' בחלון ההרשאות. SensonirNET רצה כמנהל – תיקוני רשת, תעבורה לפי תוכנה וסיסמאות Wi-Fi דורשים זאת.",en:"Download, run it and click 'Yes' in the permission window. SensonirNET runs as administrator – network repairs, traffic per program and Wi-Fi passwords need it."},
+  n_q2:{he:"למה רשימת ה-Wi-Fi ריקה?",en:"Why is the Wi-Fi list empty?"},
+  n_a2q:{he:"ב-Windows 11 החדש רשימת הרשתות זמינה רק כששירותי המיקום פעילים: הגדרות ← פרטיות ואבטחה ← מיקום ← להדליק את 'שירותי מיקום' ואת 'גישה של אפליקציות שולחן עבודה'. SensonirNET לא משתמשת במיקום ולא שומרת אותו – Windows פשוט דורש זאת. יש בתוכנה כפתור שפותח את המסך הזה.",en:"On new Windows 11 the network list is available only while Location is on: Settings → Privacy & security → Location → turn on Location services and 'Let desktop apps access your location'. SensonirNET does not use or store your location – Windows simply requires it. The app has a button that opens this screen."},
+  n_q3:{he:"Windows חוסם או מזהיר בהתקנה?",en:"Windows blocks or warns during install?"},
   g_help_ss:{he:"<b>'Windows protected your PC'</b> (SmartScreen) – לוחצים על More info ואז על Run anyway.",en:"<b>'Windows protected your PC'</b> (SmartScreen) – click More info and then Run anyway."},
-  g_help_sac:{he:"<b>'Smart App Control blocked an app'</b> או 'blocked by your organization's Device Guard policy' – זו הגנת Smart App Control, שחוסמת כל תוכנה לא חתומה, ואין בה אפשרות לאשר תוכנה אחת. בודקים אם היא פעילה ב-Windows Security ← App &amp; browser control ← Smart App Control. האפשרות היחידה היא לכבות אותה – זה משפיע על כל המחשב, ולכן ההחלטה שלכם.",en:"<b>'Smart App Control blocked an app'</b> or 'blocked by your organization's Device Guard policy' – this is Smart App Control, which blocks every unsigned program and cannot allow a single one. Check whether it is on in Windows Security → App &amp; browser control → Smart App Control. The only option is to turn it off – that affects the whole computer, so the decision is yours."},
-  g_k1:{he:"הורדת הגרסה האחרונה",en:"Download the latest version"},
+  g_help_sac:{he:"<b>'Smart App Control blocked an app'</b> – זו הגנת Smart App Control, שחוסמת כל תוכנה לא חתומה. האפשרות היחידה היא לכבות אותה (Windows Security ← App &amp; browser control ← Smart App Control) – זה משפיע על כל המחשב, ולכן ההחלטה שלכם.",en:"<b>'Smart App Control blocked an app'</b> – this is Smart App Control, which blocks every unsigned program. The only option is to turn it off (Windows Security → App &amp; browser control → Smart App Control) – that affects the whole computer, so the decision is yours."},
+  n_q4:{he:"מה קורה עם המידע שלי?",en:"What happens to my data?"},
+  n_a4q:{he:"הכול נשאר במחשב: אין ענן, אין חשבון ואין איסוף נתונים. האינטרנט משמש רק לבדיקות שאתם מפעילים (פינג, מהירות, DNS) ולבדיקת עדכונים.",en:"Everything stays on the computer: no cloud, no account and no data collection. The internet is used only for tests you run (ping, speed, DNS) and for the update check."},
+  n_q5:{he:"איך מתעדכנים?",en:"How does it update?"},
+  n_a5q:{he:"כשיוצאת גרסה חדשה נפתח בתוכנה חלון ששואל אם לעדכן. הקובץ נבדק (SHA-256) לפני ההתקנה, וההגדרות וההיסטוריה נשמרות.",en:"When a new version is out, a window in the app asks whether to update. The file is verified (SHA-256) before it is installed, and your settings and history are kept."},
+  n_cta_t:{he:"הכלי שתמיד רצית בתיק הטכנאי",en:"The tool you always wanted in your kit"},
+  n_cta_p:{he:"חינם, בלי פרסומות ובלי חשבון. Windows 10 / 11 (64 ביט).",en:"Free, no ads and no account. Windows 10 / 11 (64-bit)."},
   g_k2:{he:"צריכים עזרה? דברו איתנו",en:"Need help? Talk to us"},
+  nav_diag:{he:"בדיקת איטיות",en:"Slowness check"},
+  nav_report:{he:"דוח ללקוח",en:"Customer report"},
   g_meta:{he:"גרסה",en:"Version"},
   f_ff:{he:"אתר FiberFix",en:"FiberFix website"}
 };
