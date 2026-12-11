@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.1.0/SensonirNET-Setup-0.1.0.exe",
-  "sha256": "6e95becc2e4f18c7eb8ef4c861defb53d6580cc0a0462a93be6c1804b49ea995",
-  "size": 29450594,
+  "version": "0.3.0",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.0/SensonirNET-Setup-0.3.0.exe",
+  "sha256": "d11522c3e58f6029b8da0d02faf3fadb9bf56a54c04230e20dea9ff406ec7082",
+  "size": 29623461,
   "notes": [
-    "First version of SensonirNET - the network toolkit, sister app of Sensonir",
-    "Network overview: every detail of the chosen network on one screen, with live traffic and quick tests",
-    "Adapters: link speed, duplex, CRC errors, driver age, power saving and every driver setting with advice",
-    "IP scanner: every address in order with name, MAC, maker, device type, ping and open services",
-    "Wi-Fi analyzer: channel graph with real widths, busy / free channels and the recommended channel",
-    "Slowness check, toolbox, one-click repairs with backup, monitoring and alerts, app usage, saved Wi-Fi and PDF reports"
+    "Site plan: set once how the access points should be set up (widths, 2.4 GHz channels, security, region, bands) - every access point is checked against it",
+    "Access points: IP address of each access point (matched by MAC) with a one-click Admin page; speed per access point (ping to the router and download through each one)",
+    "New: Site survey - a walk test that records every access point's signal, finds where the computer stayed on a weak access point, and measures the drop at each move; coverage map on your floor plan",
+    "Visits: what changed at a customer's site since the last visit; handover report (PDF) with the access points, the installation check, speeds, the walk test and the coverage map",
+    "IP scanner: finds every DHCP server on the network (a second router / rogue DHCP) and IP address conflicts",
+    "Live access point tracking in the background, roam notifications and an always-on-top mini window"
   ],
-  "published": "2026-12-10"
+  "published": "2026-12-11"
 }
