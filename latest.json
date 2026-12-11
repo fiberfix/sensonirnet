@@ -1,12 +1,10 @@
 {
-  "version": "0.3.3",
-  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.3/SensonirNET-Setup-0.3.3.exe",
-  "sha256": "7ca60d3705f1e345e893941309e1e7a034fa569a8ab37fa76ccdc8b732da8d72",
-  "size": 29712709,
+  "version": "0.3.4",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.4/SensonirNET-Setup-0.3.4.exe",
+  "sha256": "8a5fdae49239694d3e80fd1d9749b368ff7f3a4d9a9c71d25e85e87380807ef6",
+  "size": 29715329,
   "notes": [
-    "Access points: a radio with private (random) addresses is matched to the access point it most likely belongs to (no radio of its own in that band, similar strength, same maker when known) - one click \"Join them\"",
-    "When it could belong to more than one access point, the app says so and does not guess",
-    "No more misleading \"No 5 GHz heard\" / \"Missing network\" warnings that only came from an access point split in two rows"
+    "Updates: when a new version is out, the update window comes up again every 10 minutes until it is installed - also when SensonirNET sits in the tray (\"Skip this version\" still stops it)"
   ],
   "published": "2026-12-11"
 }
