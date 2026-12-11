@@ -1,11 +1,11 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.1/SensonirNET-Setup-0.3.1.exe",
-  "sha256": "dd969212ab211394aa4f1f189e0625251345ac4a5340040727831c94a80de6e4",
-  "size": 29698701,
+  "version": "0.3.2",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.2/SensonirNET-Setup-0.3.2.exe",
+  "sha256": "9c909db185963f57a997d09ae925422edf4e5bc0a6d17aaa5a9fdf0ccad8d81d",
+  "size": 29699476,
   "notes": [
-    "New update window in SensonirNET's own design - the app tile, version and a live progress bar, in your theme - instead of the plain installer window",
-    "New opening window: SensonirNET shows its loading progress from the first moment, then fades into the app"
+    "Fixed: \"Launch SensonirNET\" at the end of the installation failed with \"CreateProcess failed; code 740\"",
+    "Fixed: the window could open with an edge behind the taskbar - it now always opens inside the free area of the screen"
   ],
   "published": "2026-12-11"
 }
