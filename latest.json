@@ -1,15 +1,11 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.0/SensonirNET-Setup-0.3.0.exe",
-  "sha256": "d11522c3e58f6029b8da0d02faf3fadb9bf56a54c04230e20dea9ff406ec7082",
-  "size": 29623461,
+  "version": "0.3.1",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.1/SensonirNET-Setup-0.3.1.exe",
+  "sha256": "dd969212ab211394aa4f1f189e0625251345ac4a5340040727831c94a80de6e4",
+  "size": 29698701,
   "notes": [
-    "Site plan: set once how the access points should be set up (widths, 2.4 GHz channels, security, region, bands) - every access point is checked against it",
-    "Access points: IP address of each access point (matched by MAC) with a one-click Admin page; speed per access point (ping to the router and download through each one)",
-    "New: Site survey - a walk test that records every access point's signal, finds where the computer stayed on a weak access point, and measures the drop at each move; coverage map on your floor plan",
-    "Visits: what changed at a customer's site since the last visit; handover report (PDF) with the access points, the installation check, speeds, the walk test and the coverage map",
-    "IP scanner: finds every DHCP server on the network (a second router / rogue DHCP) and IP address conflicts",
-    "Live access point tracking in the background, roam notifications and an always-on-top mini window"
+    "New update window in SensonirNET's own design - the app tile, version and a live progress bar, in your theme - instead of the plain installer window",
+    "New opening window: SensonirNET shows its loading progress from the first moment, then fades into the app"
   ],
   "published": "2026-12-11"
 }
