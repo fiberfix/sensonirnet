@@ -161,3 +161,6 @@ html[data-theme="light"] footer{background:transparent;color:var(--g-muted)}
 .s-card .s-bars{position:absolute;left:7%;right:7%;bottom:12%;display:flex;flex-direction:column;gap:9%}
 .s-card .s-bars i{display:block;height:6px;border-radius:99px;background:rgba(255,255,255,.10);position:relative;overflow:hidden}
 .s-card .s-bars i::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:99px;background:var(--c)}
+/* SensonirNET logo (shield + name, 3:1) - a little taller than the family's square-mark logos so the name reads */
+.navbar-logo img{height:46px}
+@media (max-width:640px){.navbar-logo img{height:38px}}
