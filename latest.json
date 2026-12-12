@@ -1,12 +1,10 @@
 {
-  "version": "0.3.5",
-  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.5/SensonirNET-Setup-0.3.5.exe",
-  "sha256": "0e9f1458c28a6080041a3d4559d4b14a62751b160635acd5c62407a1e033cfe8",
-  "size": 31572399,
+  "version": "0.3.6",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.6/SensonirNET-Setup-0.3.6.exe",
+  "sha256": "c2a4a91ecfb3e05acd3ce331292fddc7ef23edf10bed028bce2f2b7107bc1dbb",
+  "size": 30712815,
   "notes": [
-    "New icon and logo",
-    "A new modern look: icons, buttons and windows",
-    "Updates are faster and more reliable"
+    "New SensonirNET icon - the glossy network shield"
   ],
   "published": "2026-12-12"
 }
