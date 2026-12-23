@@ -1,10 +1,15 @@
 {
-  "version": "0.3.6",
-  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.6/SensonirNET-Setup-0.3.6.exe",
-  "sha256": "c2a4a91ecfb3e05acd3ce331292fddc7ef23edf10bed028bce2f2b7107bc1dbb",
-  "size": 30712815,
+  "version": "0.3.7",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.7/SensonirNET-Setup-0.3.7.exe",
+  "sha256": "d7aa1fe447982b703cd44cc4487c8bb48999fd8c6fe8f30dcfc6be1911642983",
+  "size": 30946509,
   "notes": [
-    "New SensonirNET icon - the glossy network shield"
+    "Access points: a clearer list and a details card - maker, model, serial number, IP, and the 6 GHz radio",
+    "Finds other people's networks on the channels of every access point, with a map and what to do",
+    "Slowness check: no false alarm when the router does not answer ping, and a busy channel is judged fairly",
+    "Reports: address and notes are kept per customer; the PDF has the equipment list and the neighbors",
+    "Clearer design in small windows, arrows on every drop-down list",
+    "Safer updates: the installer is checked again at the moment it starts"
   ],
-  "published": "2026-12-12"
+  "published": "2026-12-23"
 }
