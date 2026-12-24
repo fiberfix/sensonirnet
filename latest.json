@@ -1,15 +1,15 @@
 {
-  "version": "0.3.7",
-  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.3.7/SensonirNET-Setup-0.3.7.exe",
-  "sha256": "d7aa1fe447982b703cd44cc4487c8bb48999fd8c6fe8f30dcfc6be1911642983",
-  "size": 30946509,
+  "version": "0.4.0",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.4.0/SensonirNET-Setup-0.4.0.exe",
+  "sha256": "bf85368c86283d97961181da71e06917756ac4274edf0103fabd5a946fa1e1cb",
+  "size": 31086698,
   "notes": [
-    "Access points: a clearer list and a details card - maker, model, serial number, IP, and the 6 GHz radio",
-    "Finds other people's networks on the channels of every access point, with a map and what to do",
-    "Slowness check: no false alarm when the router does not answer ping, and a busy channel is judged fairly",
-    "Reports: address and notes are kept per customer; the PDF has the equipment list and the neighbors",
-    "Clearer design in small windows, arrows on every drop-down list",
-    "Safer updates: the installer is checked again at the moment it starts"
+    "Site checkup: one button checks the whole network, gives a score and says what to fix first, with one PDF",
+    "Connection log: records every outage with its exact time and on which side it was, with a report for the provider",
+    "Address map: every address of the network, what the router hands out, and the next free one for new equipment",
+    "Security check: what is open to the internet, risky services, Wi-Fi security and the firewall",
+    "Devices get your own names and notes, and every scan shows what changed since the last one",
+    "The monitor goes on by itself after a restart of SensonirNET, and a virtual switch is no longer taken for a second DHCP server"
   ],
-  "published": "2026-12-23"
+  "published": "2026-12-24"
 }
