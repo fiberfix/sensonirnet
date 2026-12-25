@@ -1,15 +1,15 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.4.0/SensonirNET-Setup-0.4.0.exe",
-  "sha256": "bf85368c86283d97961181da71e06917756ac4274edf0103fabd5a946fa1e1cb",
-  "size": 31086698,
+  "version": "0.4.1",
+  "url": "https://github.com/fiberfix/sensonirnet/releases/download/v0.4.1/SensonirNET-Setup-0.4.1.exe",
+  "sha256": "618026a7a074772df7b582a9010042cc01169bdc30386c3056ec97233bd6ca4d",
+  "size": 31092484,
   "notes": [
-    "Site checkup: one button checks the whole network, gives a score and says what to fix first, with one PDF",
-    "Connection log: records every outage with its exact time and on which side it was, with a report for the provider",
-    "Address map: every address of the network, what the router hands out, and the next free one for new equipment",
-    "Security check: what is open to the internet, risky services, Wi-Fi security and the firewall",
-    "Devices get your own names and notes, and every scan shows what changed since the last one",
-    "The monitor goes on by itself after a restart of SensonirNET, and a virtual switch is no longer taken for a second DHCP server"
+    "The connection log keeps recording also when a DNS server sends a damaged answer",
+    "Customer data is saved safely: a power cut in the middle of a save can not lose it, and similar customer names never share a file",
+    "The menu fits low laptop screens - nothing covers the logo any more",
+    "Network and device names that mix Hebrew and English are shown correctly",
+    "A copied Wi-Fi password is cleared from the clipboard after 30 seconds",
+    "One switch for the internet alert, a camera icon for cameras, and many small design fixes"
   ],
-  "published": "2026-12-24"
+  "published": "2026-12-25"
 }

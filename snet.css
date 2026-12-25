@@ -145,6 +145,7 @@ html[dir="rtl"] .n-band{background:linear-gradient(270deg,var(--g-band0),var(--g
   .n-grid,.n-family,.n-chain{grid-template-columns:1fr}
   .n-float{display:none}
   .n-frame{transform:none}
+  .n-frame::before{inset:-40px -20px auto}
 }
 @media (prefers-reduced-motion:reduce){
   .n-strip-in,.n-float,.n-pulse{animation:none}

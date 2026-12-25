@@ -64,7 +64,7 @@
   var loginIc = document.createElement('a');
   loginIc.className = 'nav-login-ic';
   loginIc.href = 'download/';
-  loginIc.setAttribute('aria-label', 'הורדת Sensonir');
+  loginIc.setAttribute('aria-label', 'הורדת SensonirNET');
   loginIc.setAttribute('data-i18n-aria', 'aria_login');   /* FAB-RV8L */
   /* 18.08 (ניר): אייקון משתמש-בעיגול — קריא כ"חשבון/התחברות" (החץ-לדלת נקרא כיציאה) */
   loginIc.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M4 20h16"/></svg>';
@@ -380,7 +380,7 @@ var FAB_BASE_T = {
   nav_cta:{he:'הורדה ל-Windows',en:'Download for Windows'},
   footer_txt:{he:'© FiberFix 2026 · כל הזכויות שמורות',en:'© FiberFix 2026 · All rights reserved'},
   th_dark:{he:'מצב כהה',en:'Dark mode'}, th_light:{he:'מצב בהיר',en:'Light mode'}, aria_theme:{he:'תמה',en:'Theme'}, aria_langsw:{he:'שפה',en:'Language'},
-  aria_menu:{he:'תפריט',en:'Menu'}, aria_login:{he:'הורדת Sensonir',en:'Download Sensonir'}
+  aria_menu:{he:'תפריט',en:'Menu'}, aria_login:{he:'הורדת SensonirNET',en:'Download SensonirNET'}
 };
 function fabDict(){ return Object.assign({}, FAB_BASE_T, window.FAB_PAGE_T || {}); }
 /* FAB-RV5G (15.10): ‎?lang=en‎ (כל קישורי hreflang="en") — הסניפט שלפני הציור הפך ל-LTR, ואז fabApplyLang קרא רק
